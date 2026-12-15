@@ -2,6 +2,7 @@
 
 - Tên nhóm: hello world
 - Mã nhóm dùng cho evalkit và giao diện: `HELLOWORLD`
+- Trưởng nhóm: Minh (2A202603330), tạo repo nhóm, commit và push hai tag `fixes-d28`, `nop-d28`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |
 | --- | --- | --- | --- |
