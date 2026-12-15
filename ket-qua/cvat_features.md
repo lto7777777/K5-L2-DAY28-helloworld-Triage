@@ -1,4 +1,4 @@
-# Tính năng CVAT cần có — Nhóm helloworld (nâng cao, tùy chọn)
+# Tính năng CVAT cần có — Nhóm hello world (nâng cao, tùy chọn)
 
 Mỗi tính năng gắn với một vấn đề nhóm gặp trong buổi hôm nay. Số liệu lấy từ `metrics_repro.md`, `slices.md`, `triage.json` và
 `fixes.csv` của nhóm.

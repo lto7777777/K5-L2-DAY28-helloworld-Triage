@@ -1,4 +1,4 @@
-# Quyết định — Nhóm helloworld (mã HELLOWORLD)
+# Quyết định — Nhóm hello world (mã HELLOWORLD)
 
 Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
 

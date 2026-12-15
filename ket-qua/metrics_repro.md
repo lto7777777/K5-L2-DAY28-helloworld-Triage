@@ -1,4 +1,4 @@
-# Tái lập số liệu — Nhóm helloworld (mã HELLOWORLD)
+# Tái lập số liệu — Nhóm hello world (mã HELLOWORLD)
 
 Người giữ: Minh (P1, Trưởng đánh giá). Lệnh đã chạy từ gốc repo, gói `student_pack/` coach phát:
 

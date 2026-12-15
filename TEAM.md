@@ -1,6 +1,6 @@
 # Thành viên và phân công · Day 28
 
-- Tên nhóm: helloworld
+- Tên nhóm: hello world
 - Mã nhóm dùng cho evalkit và giao diện: `HELLOWORLD`
 
 | Họ và tên | MSSV | Vai trò | Phần việc |

@@ -1,4 +1,4 @@
-# Cắt lát — Nhóm helloworld (mã HELLOWORLD)
+# Cắt lát — Nhóm hello world (mã HELLOWORLD)
 
 Người giữ: Minh (P1). Mọi lát dùng cùng tập hộp nhãn cho v1 và v2 (6816 hộp). Một hộp nằm trong tử số khi `lab_match >= 0` theo giao thức công bố (BEV IoU ≥ 0,3, không xét class). Khoảng cách và số điểm lấy từ dòng `src=label` của `support.csv`, ghép theo frame và ID nhãn. Cột “Mất” là số hộp v1 khớp mà v2 không khớp. Trên toàn tập không có hộp nào v2 khớp mà v1 bỏ sót (0/6816).
 

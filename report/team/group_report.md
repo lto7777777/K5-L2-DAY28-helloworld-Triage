@@ -1,4 +1,4 @@
-# Báo cáo gửi đội mô hình — Nhóm helloworld (mã HELLOWORLD)
+# Báo cáo gửi đội mô hình — Nhóm hello world (mã HELLOWORLD)
 
 Một trang. Chỉ ghi số tổng hợp; không có ảnh, nhãn hay số liệu từng hộp của dữ liệu VinFast. Người viết: Lương (P4).
 
