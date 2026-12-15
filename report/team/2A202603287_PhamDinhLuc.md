@@ -1,6 +1,6 @@
 # Báo cáo cá nhân · Day 28
 
-- MSSV: 2A20260327
+- MSSV: 2A202603287
 - Họ và tên: Phạm Đình Lực
 - Mã nhóm và vai trò: HELLOWORLD · P2 Trưởng phân loại (dẫn T4)
 
