@@ -1,0 +1,13 @@
+# Quyết định — Nhóm helloworld (mã HELLOWORLD)
+
+Release = đủ tốt để dùng tiếp; Hold = chưa đủ bằng chứng, nêu phép đo cần làm; Rework = lỗi đã xác nhận, nêu phần phải làm lại và ai làm.
+
+| Đối tượng (bản mô hình / sequence) | Quyết định | Lý do (kèm số liệu) | Điều kiện / việc cần làm |
+| --- | --- | --- | --- |
+| Mô hình v2 | **Rework** | Trên cùng 6816 hộp nhãn, v2 mất 245 hộp v1 khớp và không lấy thêm hộp nào; 210/245 là class 5 (84,5% → 44,3%; class 5 gần và dày điểm 96,0% → 27,2%). IDSW 49 → 94, trong đó 47 lần chỉ có ở v2. Mọi hộp class 3 của v2 dài 0,62× nhãn (125/125). Recall có trọng số giảm 7,40 điểm | Đội mô hình tìm và sửa phần thay đổi về class 5, liên kết track và kích thước class 3, rồi đánh giá lại trên tập nhãn đã sửa. Đạt khi: recall class 5 ≥ 84,5%, tỉ lệ dài class 3 trong 0,77–1,3, IDSW chỉ có ở v2 ≤ 5, và báo cáo kèm số xét class |
+| Mô hình v1 | **Release** (giữ đang dùng) | Không có hộp nào v2 khớp mà v1 bỏ sót; recall 83,4% (5683/6816), precision 96,8% (5683/5869) | Dùng tiếp đến khi v2 đạt các điều kiện trên |
+| Kết luận của đội mô hình “nguyên nhân là nhãn” | **Không chấp nhận** | Nhãn chung cho hai bản nên lỗi nhãn làm cả hai cùng sai; 245/245 hộp chênh lệch là khác biệt mô hình. Bỏ class 5 thì v2 chỉ kém 0,56 điểm | Đội mô hình trả lời bằng số so cùng hộp, cùng frame |
+| Bộ nhãn sequence_03 | **Rework** | f22–30 nhãn lệch một frame so với dữ liệu: nhãn frame f khớp dự đoán frame f+1 (recall 0,83–1,00 thay vì 0,00–0,20); 9/118 hộp khớp ở cả hai bản | Nhóm dữ liệu sửa bước ghép nhãn quanh khoảng đứt f21 rồi xuất lại; kiểm bằng phép so nhãn-f với dự đoán-(f±1) cho mọi frame |
+| Bộ nhãn sequence_01, 04, 05 (lỗi đã sửa) | **Rework** (đã làm phần chính) | 30 thao tác: 6 nhãn ma, 6 track phóng to 1,33×, 3 track sai class, 2 cặp hoán đổi ID, 7 frame lật hướng. Sau sửa: hộp lệch kích thước quá 1,3× so với dự đoán giảm 24 → 0, IDSW v1 49 → 45 | Nhóm gán nhãn sửa nốt 3 track còn lật hướng (15 frame) và thêm nhãn cho track seq05/1137 ở f10–14 (vật có 1117–4122 điểm). Chờ điểm coach về phần chất lượng khôi phục |
+| Cặp hộp trùng class 1 và 2 (27 cặp, 25 ở sequence_01) | **Hold** | Cùng một vật có hai hộp khác class; dự đoán v1 cũng có cặp trùng (21 cặp ở seq01), nên chưa rõ đây là lỗi gán nhãn hay bước ghép dữ liệu | Phép đo: tra nguồn ghép của sequence_01 và kiểm hai hộp có cùng tập điểm không. Chưa xóa hộp nào khi chưa có kết quả |
+| Các đợt mất điểm theo cung (seq01 f48–54, seq03 f38–50, seq04 f10–13 và f20–24, seq05 f42–49) | **Hold** | 409 hộp 0 điểm nằm trong cung không còn điểm BEV nào; chỉ 33 hộp khớp ở cả hai bản | Nhóm cảm biến kiểm dữ liệu thô của các frame này. Đến khi có kết quả, đánh dấu các frame đó và báo số liệu có và không có chúng |
