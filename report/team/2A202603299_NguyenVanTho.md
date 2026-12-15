@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28
 
-- MSSV: (điền MSSV)
-- Họ và tên: Thọ (điền đủ họ tên)
+- MSSV: 2A202603299
+- Họ và tên: Nguyễn Văn Thọ
 - Mã nhóm và vai trò: HELLOWORLD · P3 Trưởng sửa nhãn (dẫn T5)
 
 ## Việc đã thực hiện

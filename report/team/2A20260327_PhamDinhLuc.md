@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28
 
-- MSSV: (điền MSSV)
-- Họ và tên: Lực (điền đủ họ tên)
+- MSSV: 2A20260327
+- Họ và tên: Phạm Đình Lực
 - Mã nhóm và vai trò: HELLOWORLD · P2 Trưởng phân loại (dẫn T4)
 
 ## Việc đã thực hiện

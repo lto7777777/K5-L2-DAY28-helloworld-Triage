@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28
 
-- MSSV: (điền MSSV)
-- Họ và tên: Lương (điền đủ họ tên)
+- MSSV: 2A202603302
+- Họ và tên: Phạm Thị Lương
 - Mã nhóm và vai trò: HELLOWORLD · P4 Trưởng báo cáo (dẫn T6)
 
 ## Việc đã thực hiện

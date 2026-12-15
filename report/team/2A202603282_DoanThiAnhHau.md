@@ -1,7 +1,7 @@
 # Báo cáo cá nhân · Day 28
 
-- MSSV: (điền MSSV)
-- Họ và tên: Hậu (điền đủ họ tên)
+- MSSV: 2A202603282
+- Họ và tên: Đoàn Thị Ánh Hậu
 - Mã nhóm và vai trò: HELLOWORLD · P5 Điều phối (cả buổi)
 
 ## Việc đã thực hiện
